@@ -1,0 +1,5 @@
+# Pastas e arquivos que NÃO devem ir para o GitHub
+.env
+.venv/
+__pycache__/
+*.db-journal
